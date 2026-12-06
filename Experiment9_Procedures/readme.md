@@ -61,7 +61,8 @@ Key Differences:
 - Call the procedure with a number as input.
 
 **Expected Output:**  
-Square of 6 is 36
+<img width="410" height="320" alt="image" src="https://github.com/user-attachments/assets/1e929347-1805-49aa-a190-123e0f56c948" />
+
 
 ---
 
@@ -75,7 +76,8 @@ Square of 6 is 36
 - Call the function using a `SELECT` statement or in an anonymous block.
 
 **Expected Output:**  
-Factorial of 5 is 120
+<img width="486" height="275" alt="image" src="https://github.com/user-attachments/assets/f4b83959-807e-4619-8df7-57d168b9ca7e" />
+
 
 ---
 
@@ -88,7 +90,8 @@ Factorial of 5 is 120
 - Display whether it is Even or Odd using `DBMS_OUTPUT.PUT_LINE`.
 
 **Expected Output:**  
-12 is Even
+<img width="357" height="237" alt="image" src="https://github.com/user-attachments/assets/93ef2ed3-8de5-42a0-8ff8-22977373ba7c" />
+
 
 ---
 
@@ -102,7 +105,8 @@ Factorial of 5 is 120
 - Call the function and display the output.
 
 **Expected Output:**  
-Reversed number of 1234 is 4321
+<img width="577" height="275" alt="image" src="https://github.com/user-attachments/assets/0c25ba37-4be9-4b81-bda6-902dd41669ee" />
+
 
 ---
 
@@ -115,12 +119,8 @@ Reversed number of 1234 is 4321
 - Display the multiplication results using `DBMS_OUTPUT.PUT_LINE`.
 
 **Expected Output:**  
-Multiplication table of 5:  
-5 x 1 = 5  
-5 x 2 = 10  
-5 x 3 = 15  
-...  
-5 x 10 = 50
+<img width="362" height="322" alt="image" src="https://github.com/user-attachments/assets/e3cc46fd-6ee4-4109-8cf6-11ac6668451f" />
+
 
 ## RESULT
 Thus, the PL/SQL programs using procedures and functions were written, compiled, and executed successfully.
