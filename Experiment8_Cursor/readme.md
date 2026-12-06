@@ -77,7 +77,7 @@ END;
 - Implement exception handling to catch the relevant exceptions and display appropriate messages.
 
 **Output:**  
-The program should display the employee details or an error message.
+<img width="855" height="360" alt="image" src="https://github.com/user-attachments/assets/e37f6f7f-75ea-46ec-8108-d10a6ec58811" />
 
 ---
 
@@ -96,7 +96,8 @@ The program should display the employee details or an error message.
 - Implement exception handling to catch and display relevant error messages.
 
 **Output:**  
-The program should display the employee details within the specified salary range or an error message if no data is found.
+<img width="851" height="302" alt="image" src="https://github.com/user-attachments/assets/d979240f-7737-4da6-b811-8e1e1e96b9bb" />
+
 
 ---
 
@@ -115,7 +116,8 @@ The program should display the employee details within the specified salary rang
 - Implement exception handling to catch the relevant exceptions.
 
 **Output:**  
-The program should display employee names with their department numbers or the appropriate error message if no data is found.
+<img width="848" height="338" alt="image" src="https://github.com/user-attachments/assets/28a7d548-7043-4b09-ae47-e8c85de98cbc" />
+
 
 ---
 
@@ -134,7 +136,8 @@ The program should display employee names with their department numbers or the a
 - Implement exception handling to catch the relevant exceptions and display appropriate messages.
 
 **Output:**  
-The program should display employee records or the appropriate error message if no data is found.
+<img width="692" height="331" alt="image" src="https://github.com/user-attachments/assets/f6523d04-5afb-4c1f-b62c-82a1734e79f0" />
+
 
 ---
 
@@ -153,7 +156,8 @@ The program should display employee records or the appropriate error message if 
 - Implement exception handling to handle `NO_DATA_FOUND` or other errors that may occur.
 
 **Output:**  
-The program should update employee salaries and display a message, or it should display an error message if no data is found.
+<img width="493" height="310" alt="image" src="https://github.com/user-attachments/assets/932dcf15-f46a-40f2-adae-1573fa7278ba" />
+
 
 ---
 
